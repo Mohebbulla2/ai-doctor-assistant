@@ -1,0 +1,16 @@
+# Existing app update
+- [x] Transcribe six screenshot profiles and use initials; each record identifies its matching named screenshot. No fees, personal photos or experience periods are visible; only orthopedics has a BMDC number. Rank/workplace conflicts are retained rather than reconciled.
+- [x] Real doctor search, availability, profiles and recommendation cards.
+- [x] Demo appointments, doctor chat notices and 3-contact/30-day Free rule; action and storage tests passed.
+- [x] One unlimited AI Health Assistant with image attachments and specialist recommendations; implementation and attachment-rule tests complete.
+- [x] Dashboard, pricing copy and footer disclaimer.
+- [x] Public desktop/mobile/profile verification and 23 tests passed; changes saved.
+- [x] Verified signed-in AI photo replies, matching specialist recommendations, generated reports and appointment readback after reload. History saves image placeholders, not image data; mobile has no horizontal overflow and no runtime errors were observed.
+- [x] Add AI Assistant navigation and directory shortcut; reuse completed chat and recommendations unchanged.
+- [x] Add shared guest/Free/paid contact-usage banners on directory, profiles and dashboard.
+- [x] Verified signed-in AI navigation, shared counters, three repeated contacts and blocked fourth attempt, availability-first checks, paid banners and phone layout; 23 tests passed.
+- [x] Replace AI directory shortcut with highlighted doctor-style card and shared logo avatars; verified desktop card and mobile composer.
+- [x] Add browser-only Bengali/English voice dictation, persistence and lifecycle/error handling; 27 tests passed, with simulated browser speech events verifying interim text, permission denial, language restoration and navigation cleanup. Actual microphone transcription cannot be tested in the headless browser.
+- [x] Reorder the directory card and fix signed-out navigation; desktop/mobile order, URL tabs and single-line links verified.
+- [x] Update sign-in/sign-up, save full-name profiles and add password recovery; private profile read and real reset-email request passed. Email inbox delivery, confirmation-link completion, new-account creation and live Google authorization remain unverified.
+- [x] Return Home on all sign-outs without deleting local history; real signed-in sign-out and Back behavior passed, remote sign-out covered by tests, and all 35 tests passed.- [x] Chat health-report PDF file card + share note before doctor cards; missing-image safety rule in AI prompt.
